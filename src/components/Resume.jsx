@@ -9,7 +9,7 @@ const Resume = () => {
         <div className="hero-actions">
           <a
             className="btn primary pulse-effect"
-            href="/cv-akash2.pdf"
+            href="/full_stack_cv.pdf"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -17,7 +17,7 @@ const Resume = () => {
           </a>
           <a
             className="btn primary pulse-effect"
-            href="/cv-akash2.pdf"
+            href="/full_stack_cv.pdf"
             download="Akash_Saxena_Resume.pdf"
           >
              Download PDF
